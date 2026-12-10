@@ -1,0 +1,37 @@
+name: Validate Repository
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate SVG files are well-formed XML
+        run: |
+          python3 - <<'EOF'
+          import pathlib, sys, xml.etree.ElementTree as ET
+
+          svgs = [p for p in pathlib.Path(".").rglob("*.svg") if p.is_file()]
+          if not svgs:
+              print("No SVG files found.")
+              sys.exit(1)
+
+          for svg in sorted(svgs):
+              try:
+                  ET.parse(svg)
+                  print(f"OK: {svg}")
+              except ET.ParseError as e:
+                  print(f"ERROR in {svg}: {e}")
+                  sys.exit(1)
+          EOF

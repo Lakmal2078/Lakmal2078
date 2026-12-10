@@ -65,10 +65,20 @@ My interests span **Android development, web applications, backend services, aut
 
 A selection of projects I've built, explored, or actively maintained.
 
+<p align="center">
+  <a href="https://github.com/Lakmal2078/Unexpected-Keyboard"><img src="https://raw.githubusercontent.com/Lakmal2078/Lakmal2078/main/assets/projects/unexpected-keyboard.svg" width="48%" alt="Unexpected Keyboard"></a>
+  <a href="https://github.com/Lakmal2078/inclusive-eyes-chatlk"><img src="https://raw.githubusercontent.com/Lakmal2078/Lakmal2078/main/assets/projects/chatlk.svg" width="48%" alt="ChatLK (Inclusive Eyes)"></a>
+  <br/>
+  <a href="https://github.com/Lakmal2078/pkg-browser"><img src="https://raw.githubusercontent.com/Lakmal2078/Lakmal2078/main/assets/projects/pkg-browser.svg" width="48%" alt="pkg-browser"></a>
+  <a href="https://github.com/Lakmal2078/gamagemarketing"><img src="https://raw.githubusercontent.com/Lakmal2078/Lakmal2078/main/assets/projects/gamage-marketing.svg" width="48%" alt="Gamage Marketing"></a>
+</p>
+
 <details open>
 <summary><b>⌨️ Unexpected Keyboard</b> · Android</summary>
 
 A lightweight, privacy-focused Android keyboard with corner-swipe gestures, a customizable theme gallery, real-time previews, and Sinhala phonetic (Singlish) transliteration with context-aware word prediction.
+
+![Stars](https://img.shields.io/github/stars/Lakmal2078/Unexpected-Keyboard?style=flat-square&color=2563EB) ![Last Commit](https://img.shields.io/github/last-commit/Lakmal2078/Unexpected-Keyboard?style=flat-square&color=0891B2)
 
 **Built with:** Java · Android SDK · Python
 
@@ -80,6 +90,8 @@ A lightweight, privacy-focused Android keyboard with corner-swipe gestures, a cu
 
 A multilingual conversational messaging platform focused on intuitive interaction and responsive communication workflows.
 
+![Stars](https://img.shields.io/github/stars/Lakmal2078/inclusive-eyes-chatlk?style=flat-square&color=2563EB) ![Last Commit](https://img.shields.io/github/last-commit/Lakmal2078/inclusive-eyes-chatlk?style=flat-square&color=0891B2)
+
 **Built with:** JavaScript · React · WebSockets · Node.js
 
 [View repository](https://github.com/Lakmal2078/inclusive-eyes-chatlk)
@@ -89,6 +101,8 @@ A multilingual conversational messaging platform focused on intuitive interactio
 <summary><b>📦 pkg-browser</b> · Developer tooling</summary>
 
 A developer-oriented package explorer for inspecting dependencies, package metadata, and software configurations.
+
+![Stars](https://img.shields.io/github/stars/Lakmal2078/pkg-browser?style=flat-square&color=2563EB) ![Last Commit](https://img.shields.io/github/last-commit/Lakmal2078/pkg-browser?style=flat-square&color=0891B2)
 
 **Built with:** JavaScript / TypeScript · Node.js
 
@@ -100,6 +114,8 @@ A developer-oriented package explorer for inspecting dependencies, package metad
 
 A responsive, SEO-conscious web presence showcasing modern frontend implementation and web performance practices.
 
+![Stars](https://img.shields.io/github/stars/Lakmal2078/gamagemarketing?style=flat-square&color=2563EB) ![Last Commit](https://img.shields.io/github/last-commit/Lakmal2078/gamagemarketing?style=flat-square&color=0891B2)
+
 **Built with:** HTML · CSS · JavaScript · GitHub Pages
 
 [Source code](https://github.com/Lakmal2078/gamagemarketing) · [Live website](https://lakmal2078.github.io/gamagemarketing/)
@@ -109,6 +125,8 @@ A responsive, SEO-conscious web presence showcasing modern frontend implementati
 <summary><b>💳 Fast Cash New</b> · Application</summary>
 
 A digital cashier transaction workflow application focused on operational clarity and ledger tracking.
+
+![Stars](https://img.shields.io/github/stars/Lakmal2078/Fast_cash_New?style=flat-square&color=2563EB) ![Last Commit](https://img.shields.io/github/last-commit/Lakmal2078/Fast_cash_New?style=flat-square&color=0891B2)
 
 [View repository](https://github.com/Lakmal2078/Fast_cash_New)
 </details>
@@ -121,19 +139,43 @@ A digital cashier transaction workflow application focused on operational clarit
 
 <div align="center">
   <a href="https://github.com/Lakmal2078">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=Lakmal2078&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub statistics">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Lakmal2078&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight&include_all_commits=true">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=Lakmal2078&show_icons=true&rank_icon=github&hide_border=true&theme=default&include_all_commits=true">
+      <img height="180" src="https://github-readme-stats.vercel.app/api?username=Lakmal2078&show_icons=true&rank_icon=github&hide_border=true&theme=tokyonight&include_all_commits=true" alt="GitHub statistics">
+    </picture>
   </a>
   <a href="https://github.com/Lakmal2078">
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakmal2078&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Most used programming languages">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakmal2078&layout=compact&langs_count=8&hide_border=true&theme=tokyonight">
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakmal2078&layout=compact&langs_count=8&hide_border=true&theme=default">
+      <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lakmal2078&layout=compact&langs_count=8&hide_border=true&theme=tokyonight" alt="Most used programming languages">
+    </picture>
   </a>
 </div>
 
 <div align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Lakmal2078&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Lakmal2078&theme=tokyonight&hide_border=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=Lakmal2078&theme=default&hide_border=true">
+    <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=Lakmal2078&theme=tokyonight&hide_border=true" alt="GitHub contribution streak">
+  </picture>
 </div>
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lakmal2078&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Lakmal2078&theme=tokyo-night&hide_border=true&area=true">
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Lakmal2078&theme=github-compact&hide_border=true&area=true">
+    <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=Lakmal2078&theme=tokyo-night&hide_border=true&area=true" alt="GitHub contribution activity graph">
+  </picture>
+</div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Lakmal2078/Lakmal2078/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Lakmal2078/Lakmal2078/output/github-contribution-grid-snake.svg">
+    <img width="95%" src="https://raw.githubusercontent.com/Lakmal2078/Lakmal2078/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation">
+  </picture>
 </div>
 
 ## 🧭 Engineering Principles
