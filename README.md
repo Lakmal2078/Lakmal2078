@@ -16,7 +16,7 @@
 
 <p>
   <a href="https://www.linkedin.com/in/lakmal-vidanagamage"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://lakmal2078.github.io/gamagemarketing/"><img src="https://img.shields.io/badge/Portfolio-Visit-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://lakmal.lakmal-gamage.workers.dev/"><img src="https://img.shields.io/badge/Portfolio-Visit-10B981?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
   <a href="mailto:lakmalsujith25@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://wa.me/94765865387"><img src="https://img.shields.io/badge/WhatsApp-Message-25D366?style=flat-square&logo=whatsapp&logoColor=white" alt="WhatsApp"></a>
 </p>
@@ -66,7 +66,7 @@ My interests span **Android development, web applications, backend services, aut
 A selection of projects I've built, explored, or actively maintained.
 
 <p align="center">
-  <a href="https://github.com/Lakmal2078/Unexpected-Keyboard"><img src="https://raw.githubusercontent.com/Lakmal2078/Lakmal2078/main/assets/projects/unexpected-keyboard.svg" width="48%" alt="Unexpected Keyboard"></a>
+  <a href="https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard"><img src="https://raw.githubusercontent.com/Lakmal2078/Lakmal2078/main/assets/projects/unexpected-keyboard.svg" width="48%" alt="KeyCraft Sinhala Keyboard"></a>
   <a href="https://github.com/Lakmal2078/inclusive-eyes-chatlk"><img src="https://raw.githubusercontent.com/Lakmal2078/Lakmal2078/main/assets/projects/chatlk.svg" width="48%" alt="ChatLK (Inclusive Eyes)"></a>
   <br/>
   <a href="https://github.com/Lakmal2078/pkg-browser"><img src="https://raw.githubusercontent.com/Lakmal2078/Lakmal2078/main/assets/projects/pkg-browser.svg" width="48%" alt="pkg-browser"></a>
@@ -74,15 +74,15 @@ A selection of projects I've built, explored, or actively maintained.
 </p>
 
 <details open>
-<summary><b>⌨️ Unexpected Keyboard</b> · Android</summary>
+<summary><b>⌨️ KeyCraft Sinhala Keyboard</b> · Android</summary>
 
-A lightweight, privacy-focused Android keyboard with corner-swipe gestures, a customizable theme gallery, real-time previews, and Sinhala phonetic (Singlish) transliteration with context-aware word prediction.
+A lightweight, privacy-focused open-source Sinhala keyboard for Android 10+ with offline Singlish transliteration, direct Sinhala typing, corner-swipe gestures, a 5-row Termux coding layout, 32 WCAG-verified themes, and context-aware word prediction.
 
-![Stars](https://img.shields.io/github/stars/Lakmal2078/Unexpected-Keyboard?style=flat-square&color=2563EB) ![Last Commit](https://img.shields.io/github/last-commit/Lakmal2078/Unexpected-Keyboard?style=flat-square&color=0891B2)
+![Stars](https://img.shields.io/github/stars/Lakmal2078/KeyCraft-Sinhala-Keyboard?style=flat-square&color=2563EB) ![Last Commit](https://img.shields.io/github/last-commit/Lakmal2078/KeyCraft-Sinhala-Keyboard?style=flat-square&color=0891B2)
 
 **Built with:** Java · Android SDK · Python
 
-[Repository](https://github.com/Lakmal2078/Unexpected-Keyboard) · [Sinhala Guide](https://github.com/Lakmal2078/Unexpected-Keyboard/blob/master/README.si.md)
+[Repository](https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard) · [Website](https://keycraft-sinhala-landing.lakmal-gamage.workers.dev/) · [Sinhala Guide](https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard/blob/main/README.si.md)
 </details>
 
 <details>
@@ -204,8 +204,9 @@ I'm open to meaningful conversations about software, practical projects, and ope
 - 💼 **LinkedIn:** [Lakmal Vidana Gamage](https://www.linkedin.com/in/lakmal-vidanagamage)
 - ✉️ **Email:** [lakmalsujith25@gmail.com](mailto:lakmalsujith25@gmail.com)
 - 💬 **WhatsApp:** [+94 76 586 5387](https://wa.me/94765865387)
-- 🌐 **Portfolio:** [lakmal2078.github.io/gamagemarketing](https://lakmal2078.github.io/gamagemarketing/)
+- 🌐 **Portfolio:** [lakmal.lakmal-gamage.workers.dev](https://lakmal.lakmal-gamage.workers.dev/)
 - 🐙 **GitHub:** [@Lakmal2078](https://github.com/Lakmal2078)
+- 🏔️ **Codeberg:** [@Lakmal2078](https://codeberg.org/Lakmal2078)
 
 ---
 
